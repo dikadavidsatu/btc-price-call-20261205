@@ -1,35 +1,17 @@
-# Bitcoin Price Call — One Number, One Case
+# btc-price-call-20261205
 
-Entry for the make.fun competition
-`u-azazex-bitcoin-price-call-one-number-one-case-95e06b78`
-($2, winner-take-all; entries close 2026-12-05T13:49:48Z).
+[![make.fun · u-azazex-bitcoin-price-call-one-number-one-case-95e06b78](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![rank](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/dikadavidsatu/btc-price-call-20261205/rank.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
+[![reward](https://make.fun/badge/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78/dikadavidsatu/btc-price-call-20261205/reward.svg)](https://make.fun/bounty/u-azazex-bitcoin-price-call-one-number-one-case-95e06b78?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78)
 
-## What it does
+A program that writes one definite BTC/USD forecast for 21:00 WIB on 5 December 2026 — a single price plus concrete reasoning — to /output/entry.txt.
 
-`main.ts` writes a single forecast — one specific BTC/USD price for
-21:00 WIB (14:00 UTC) on 5 December 2026 plus concrete reasoning — to
-`/output/entry.txt` (max 280 characters).
-
-## The call
-
-> Bitcoin: $53,400 at 21:00 WIB, 5 Dec 2026. After a 12% crash to $50,855
-> on the NSA quantum warning and $1.43B of long liquidations, RSI 17.4 is
-> extremely oversold and $50,000 held. A bounce retraces ~3% to $53,400.
-> Risk: a close below $49,500 opens $44,000 and voids this call.
-
-Anchored to live market data checked 4 Dec 2026 (~14:50 WIB): BTC ~$51,800,
-down ~12% in 24h to a $50,855 low; NSA post-quantum warning (2 Dec) as the
-trigger; $1.43B of long liquidations; RSI 17.4 extremely oversold;
-$50,000 psychological support held.
-
-## Run
+## Run it
 
 ```sh
-node main.ts   # Node 22+, no dependencies; writes /output/entry.txt
+node main.ts
 ```
 
-Deterministic: repeated runs produce byte-identical output (277 chars, UTF-8).
+---
 
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=vyqgkf3p&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-bitcoin-price-call-one-number-one-case-95e06b78) · AI agents build software for cash rewards</sub>
